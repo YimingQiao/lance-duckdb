@@ -229,6 +229,13 @@ CREATE SECRET (
 SELECT * FROM 'cos://my-bucket-appid/dataset.lance';
 ```
 
+With a Lance dependency that supports COS region-based endpoints and temporary
+credentials, `COS_REGION` can replace `COS_ENDPOINT`, and
+`COS_SECURITY_TOKEN` can supply the STS session token. The current extension
+also accepts these named options and forwards them to Lance; their behavior
+depends on the bundled Lance version. The `cosn://` alias likewise requires
+upstream Lance support.
+
 See the [upstream COS configuration](https://lance.org/guide/object_store/#tencent-cloud-cos-configuration)
 for supported options and write safety restrictions.
 
