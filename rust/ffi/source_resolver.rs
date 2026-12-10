@@ -376,6 +376,7 @@ const PROVIDER_SCHEMES: &[&str] = &[
     "goosefs",
     "oss",
     "cos",
+    "cosn",
     "tos",
     "hf",
 ];
